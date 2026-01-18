@@ -1,0 +1,87 @@
+/* App Name */
+"app.name" = "KitchenAid";
+"app.tagline" = "Vos recettes intelligentes";
+
+/* Authentication */
+"auth.login" = "Se connecter";
+"auth.signup" = "S'inscrire";
+"auth.email" = "Email";
+"auth.password" = "Mot de passe";
+"auth.already_have_account" = "Déjà un compte ? Se connecter";
+"auth.no_account" = "Pas de compte ? S'inscrire";
+"auth.error.login" = "Erreur de connexion";
+"auth.error.signup" = "Erreur d'inscription";
+"auth.error.logout" = "Erreur de déconnexion";
+
+/* Chat */
+"chat.title" = "Chat";
+"chat.placeholder" = "Demandez une recette...";
+"chat.loading" = "Génération en cours...";
+"chat.view_recipe" = "Voir recette";
+"chat.ingredients_detected" = "Ingrédients détectés:";
+"chat.add_to_fridge" = "Ajouter au frigo";
+"chat.error" = "Désolé, une erreur s'est produite. Veuillez réessayer.";
+
+/* Recipes */
+"recipes.title" = "Mes Recettes";
+"recipes.search" = "Rechercher une recette";
+"recipes.empty" = "Aucune recette";
+"recipes.empty.description" = "Créez votre première recette via le chat";
+"recipes.loading" = "Chargement...";
+"recipes.ingredients" = "Ingrédients";
+"recipes.steps" = "Étapes";
+"recipes.comments" = "Commentaires";
+"recipes.rating" = "Note";
+"recipes.rate" = "Noter";
+"recipes.comment" = "Commenter";
+"recipes.add_photo" = "Ajouter photo";
+"recipes.twist" = "Modifier (Twist)";
+"recipes.share" = "Partager";
+"recipes.portions" = "portions";
+"recipes.minutes" = "min";
+
+/* Fridge */
+"fridge.title" = "Mon Frigo";
+"fridge.search" = "Rechercher un ingrédient";
+"fridge.empty" = "Votre frigo est vide";
+"fridge.empty.description" = "Ajoutez des ingrédients pour commencer";
+"fridge.add_item" = "Ajouter un ingrédient";
+"fridge.expires" = "Expire:";
+"fridge.loading" = "Chargement...";
+
+/* Shopping List */
+"shopping.title" = "Listes de Courses";
+"shopping.empty" = "Aucune liste de courses";
+"shopping.empty.description" = "Créez votre première liste";
+"shopping.create" = "Nouvelle liste";
+"shopping.list_name" = "Nom de la liste";
+"shopping.items" = "articles";
+"shopping.loading" = "Chargement...";
+
+/* Common */
+"common.save" = "Enregistrer";
+"common.cancel" = "Annuler";
+"common.close" = "Fermer";
+"common.add" = "Ajouter";
+"common.delete" = "Supprimer";
+"common.edit" = "Modifier";
+"common.share" = "Partager";
+"common.loading" = "Chargement...";
+"common.error" = "Erreur";
+
+/* Recipe Detail */
+"recipe.detail.rate" = "Notez cette recette";
+"recipe.detail.comment.add" = "Ajouter un commentaire";
+"recipe.detail.twist.prompt" = "Comment voulez-vous modifier cette recette ?";
+"recipe.detail.twist.title" = "Modifier la recette";
+"recipe.detail.twist.modify" = "Modifier";
+"recipe.detail.twist.loading" = "Modification en cours...";
+
+/* Add Item */
+"add_item.title" = "Ajouter un ingrédient";
+"add_item.name" = "Nom de l'ingrédient";
+"add_item.quantity" = "Quantité";
+"add_item.category" = "Catégorie";
+"add_item.expiry" = "Date d'expiration";
+"add_item.expiry.toggle" = "Ajouter une date d'expiration";
+"add_item.expiry.date" = "Date";
